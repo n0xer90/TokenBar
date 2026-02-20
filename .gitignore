@@ -1,0 +1,8 @@
+# Build artifacts
+TokenBar
+TokenBar.app/
+icon_gen
+AppIcon.iconset/
+
+# macOS
+.DS_Store
